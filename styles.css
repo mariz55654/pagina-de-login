@@ -1,0 +1,124 @@
+@import url( https://www.pexels.com/pt-br/foto/997443/ttps://www.pexels.com/pt-br/foto/vista-da-rua-de-uma-janela-de-vidro-531880/);
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Oswald", sans-serif;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    min-height: 100vh;
+    background: url('./img/pexels-lastly-997443.jpg');
+    background-size :cover;
+    background-position: center;
+}
+
+.container {
+    width: 420px;
+    background-color: transparent;
+    border: 2px solid  rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    color :white;
+    padding: 30px  40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0,  0.2);
+    backdrop-filter: blur(30px);
+}
+
+.container h1 {
+    font-size: 36px;
+    text-align: center;
+
+}
+
+.input-box {
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+}
+
+.input-box input {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50pxs;
+    outline: none;
+    font-size: 16px;
+    color: white;
+    padding: 20px 45px 20px 20px;
+    border-radius: 60px;
+}
+
+.input-box input::placeholder {
+    color : white;
+
+}
+
+.input-box i {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px; 
+}
+
+.remenber-forgot {
+    display: flex;
+    justify-content: space-between;
+    margin: -15px 0 15px;
+}
+
+.remenber-forgot label input {
+    accent-color: #fff;
+    margin-right: 5px;
+}
+
+.remenber-forgot a {
+    text-decoration: none;
+    color : white;
+}
+
+.remenber-forgot a:hover {
+    text-decoration: underline;
+}
+
+.login {
+    width: 100%; 
+    height: 50px;
+    background-color: white;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 18px;
+    color: #333;
+    font-weight: 600;
+    box-shadow:  0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.login:hover {
+    background-color: transparent;
+    border:  2px solid rgba(255,255, 255 , 0.2 );
+    color : white;
+    transition: 0.5s;
+}
+
+.register-lik {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    margin: 20px 0 15px;
+}
+
+.register-lik a {
+    text-decoration: none;
+    color : white;
+    font-weight: 600;
+}
+
+.register-lik a:hover {
+    text-decoration: underline;
+}
